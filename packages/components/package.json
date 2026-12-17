@@ -7,7 +7,7 @@
     "react-native": "0.89.0"
   },
   "devDependencies": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-native": "0.73.0"
   }
 }
